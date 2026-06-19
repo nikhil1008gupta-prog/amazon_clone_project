@@ -13,6 +13,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         {/* We will add a /checkout route here later! */}
+        
       </Routes>
     </div>
   );
